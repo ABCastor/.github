@@ -1,6 +1,8 @@
 <h1><a href="https://abcastor.com"><img src="https://raw.githubusercontent.com/ABCastor/.github/main/profile/castor-header.svg" width="220" alt="Castor*"></a></h1>
 
-Castor is [Emanuele Russo](https://emanuelegrusso.com) ([@Anneo22](https://github.com/Anneo22)) and [Edoardo Avenia](https://edoardoavenia.com) ([@edoardoavenia](https://github.com/edoardoavenia)), two people in Torino. We build software, most of it for working alongside AI agents, and we write essays about how people and machines work together at [abcastor.com](https://abcastor.com/writing/). <!-- publish-ok: history -->
+Castor is a software studio in Torino. [Emanuele Russo](https://emanuelegrusso.com) ([@Anneo22](https://github.com/Anneo22)) runs it. He co-founded it with [Edoardo Avenia](https://edoardoavenia.com) ([@edoardoavenia](https://github.com/edoardoavenia)). <!-- publish-ok: history -->
+
+Most of our software helps people work with AI agents. We [write about what we learn](https://abcastor.com/writing/). If you'd like to build something with us, [get in touch](https://abcastor.com/who/).
 
 ### Works
 
@@ -24,6 +26,7 @@ Castor is [Emanuele Russo](https://emanuelegrusso.com) ([@Anneo22](https://githu
 
 **For your own computer**
 
+- **[Casella Mail Agent](https://abcastor.com/works/mail-agent/)** lets an AI agent read your mail and draft replies.
 - **[Borgo](https://github.com/ABCastor/borgo)** compares cities on open data, weighted by what you value, in the browser, on the command line or through your AI assistant.
 - **[Descant](https://github.com/ABCastor/descant)** is the writing app our essays are written in. Every article is a Markdown file in a git repository you own.
 - **[Findstill](https://github.com/ABCastor/findstill)** searches your Apple Photos by a description of the picture, on your own Mac.
@@ -35,7 +38,7 @@ Castor is [Emanuele Russo](https://emanuelegrusso.com) ([@Anneo22](https://githu
 
 <img src="https://raw.githubusercontent.com/ABCastor/.github/main/profile/chip-gnaw.svg" width="132" align="right" alt="Chip, the Castor beaver, gnawing a tree">
 
-Half-built, in daily use by the two of us, and not public yet: istone, an archive of your own data where each app or agent reads only the slice you grant it, which Edoardo leads; Mail Agent; and Property Inventory. They are on [abcastor.com/works](https://abcastor.com/works/). <!-- publish-ok: history -->
+We're working on Property Inventory and istone, an archive of your own data where each app or agent reads only the slice you grant it. You can follow both on [Works](https://abcastor.com/works/).
 
 <p><a href="https://abcastor.com"><img src="https://raw.githubusercontent.com/ABCastor/.github/main/profile/link-castor.svg" height="18" align="absmiddle" alt="abcastor.com"></a>&nbsp; <a href="https://abcastor.com">abcastor.com</a> &nbsp;·&nbsp; <a href="https://abcastor.com/writing/">Writing</a> &nbsp;·&nbsp; <a href="https://abcastor.com/who/">Who&nbsp;we&nbsp;are</a></p>
 
